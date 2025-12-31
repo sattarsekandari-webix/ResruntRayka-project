@@ -1,0 +1,3184 @@
+/* basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 2;
+    /* border: 1px solid; */
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    border: 5px solid #EB3007;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* font face iransans */
+@font-face {
+    font-family: Iransans;
+    src: url(./fonts/IRANSans-Edit.ttf) format(TrueType);
+    font-weight: normal;
+}
+
+/* font face babyMug */
+@font-face {
+    font-family: Babymug;
+    src: url(./fonts/Babymug.otf);
+}
+
+/* font face franklin  */
+@font-face {
+    font-family: Franklin Gothic;
+    src: url(./fonts/FranklinGothic.ttf) format(TrueType);
+}
+
+
+ul li {
+    list-style-type: none;
+}
+
+
+input , label , textarea {
+    font-family : Iransans;
+}
+
+
+textarea {
+    resize: none;
+}
+
+
+
+/* progress styles  */
+.progress {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 0.5rem;
+    background-color: #EB3007;
+    width: 100%;
+    z-index: 700;
+    animation: scroll-nav 1s linear;
+    animation-timeline: scroll(root y);
+    border-radius: 2rem;
+}
+
+@keyframes scroll-nav {
+    from {
+        width: 0px;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+
+
+
+/* styles body at width max-content 480px first mobile */
+body {
+    font-family: Iransans;
+}
+
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.679),
+            rgba(0, 0, 0, 0.546)),
+        url(./images/ftcms_4f76f874-9183-4bef-969a-d4dc7cb268a8.avif);
+    background-position: center left;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    background-attachment: fixed;
+    padding-bottom: 10rem;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+button {
+    font-family: Iransans;
+}
+
+
+header .menu-bar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+header .menu-bar #menu {
+    display: none;
+}
+
+header .menu-bar .icon-menu {
+    background-color: #EB3007;
+    color: #fff;
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    position: absolute;
+}
+
+
+
+
+
+/* menu styles */
+header .menu-bar .menu-container {
+    position: fixed;
+    display: flex;
+    border-radius: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    bottom: 1%;
+    transition: all 0.3s;
+    z-index: 100000000;
+    margin: 0.5rem;
+    background-color: #ffffff;
+    box-shadow: 0 0 15px rgb(145, 145, 145);
+    padding:0.5rem;
+    /* opacity: 0; */
+}
+
+
+
+
+header .menu-bar .menu-container .menu-list ul {
+    position: absolute;
+    text-align: center;
+}
+
+header .menu-bar .menu-container ul li {
+    position:relative;
+    display:inline;
+}
+
+header .menu-bar .menu-container .menu-list li a {
+    text-decoration: none;
+}
+
+
+
+
+header .menu-bar .menu-container ul li a i {
+    color: #EB3007;
+    font-size: 1.5rem;
+    z-index: 999999;
+    padding:0.5rem;
+    transition:all 0.3s;
+    border-radius: 50%;
+}
+
+
+
+/* styles hover a menu list */
+header .menu-bar .menu-container .menu-list li a:hover i {
+    background:#EB3007;
+    padding:0.5rem;
+    border-radius:50%;
+    color:#fff;
+}
+
+
+
+
+
+
+
+
+/* text header styles */
+header .text-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transform: translateY(4rem);
+}
+
+header .text-header .welcome-text {
+    color: #ffffff;
+    font-size: 1.5rem;
+    margin-bottom: 1.7rem;
+    text-shadow: 0 0 15px #fff;
+}
+
+header .text-header .name-restruant-text {
+    font-size: 3rem;
+    color: #fff;
+    background: linear-gradient(
+        45deg ,
+        #EB3007 ,
+        #eb7d07 ,
+        #ebb207 );
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: changeColor 10s alternate infinite;
+}
+
+/* key frams for name restrunt name */
+@keyframes changeColor {
+    100% {
+        filter: hue-rotate(360deg);
+    }
+}
+
+header .text-header .btn-header {
+    border-radius: 1.5rem;
+    color: #fff;
+    margin-top: 1.5rem;
+    font-size: 1rem;
+    padding: 0.7rem 2.5rem;
+    background-color: #EB3007;
+    transition:all 0.3s;
+    border:2px solid #EB3007;
+}
+
+
+
+
+header .text-header .btn-header:hover {
+    background:none;
+}
+
+
+/* main styles (about us) for width<480px*/
+main .aboutUs-container {
+    background-image: url(./images/pexels-photo-1939485.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-bottom: 5rem;
+}
+
+
+main .aboutUs-container .textus-container {
+    transform: translateY(3rem);
+    margin: 0 2rem 0 2rem;
+}
+
+main .aboutUs-container .textus-container .text-top-aboutUs {
+    color: #EB3007;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+main .aboutUs-container .textus-container .title-aboutUs {
+    font-size: 2.5rem;
+    margin: 1.5rem 0;
+}
+
+main .aboutUs-container .textus-container .text-aboutUs {
+    color: rgb(87, 85, 85);
+}
+
+
+main .aboutUs-container .textus-container .container-img-btn {
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+    justify-content: space-between;
+}
+
+
+main .aboutUs-container .textus-container .container-img-btn .btn-aboutUs {
+    padding: 0.5rem 1.5rem;
+    border-radius: 0.8rem;
+    background: none;
+    border: 2px solid #EB3007;
+    color: #fffefe;
+    font-weight: bold;
+    overflow: hidden;
+    position: relative;
+    z-index: 9999;
+}
+
+
+main .aboutUs-container .textus-container .container-img-btn .btn-aboutUs:hover {
+    color: #EB3007;
+    transition: all 0.3s;
+}
+
+
+main .aboutUs-container .textus-container .container-img-btn .btn-aboutUs::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #EB3007;
+    top: 0;
+    right: 0;
+    transition: all 0.3s;
+    z-index: -9999;
+}
+
+
+main .aboutUs-container .textus-container .container-img-btn .btn-aboutUs:hover:before {
+    top: -100%;
+}
+
+
+main .aboutUs-container .textus-container .container-img-btn .img-sub-aboutUs {
+    transform: translateX(-2rem);
+}
+
+
+
+
+/* option page styles */
+main .option-page {
+    background: linear-gradient(rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.8)),
+        url(./images/bk-cook-.webp);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    padding: 2rem;
+    grid-gap: 1.5rem;
+}
+
+/* box continer styles  */
+main .option-page .box-continer {
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 1rem;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-bottom: 5px solid #EB3007;
+    transition: all 0.4s;
+}
+
+
+main .option-page .box-continer:hover {
+    border: 1px solid #EB3007;
+    transform: translateY(-1rem);
+}
+
+
+main .option-page .box-continer .icon {
+    border: 2px solid #EB3007;
+    padding: 1rem;
+    border-radius: 50%;
+    margin: 0.5rem;
+}
+
+
+main .option-page .box-continer .title {
+    color: #ffffff;
+    margin-top: 1rem;
+}
+
+main .option-page .box-continer .text {
+    color: #c1c0c0;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+
+
+
+
+
+
+/* section menu styles */
+.food-menu {
+    background-image: url(./images/pexels-photo-1939485.jpeg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+
+
+/* title styles */
+.food-menu .title-box {
+    text-align: center;
+    padding: 3em;
+}
+
+
+.food-menu .title-box .sub-title-menu {
+    color: #EB3007;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+
+.food-menu .title-box .title {
+    font-size: 2.5rem;
+    margin-top: 1rem;
+}
+
+
+/* box food menu styles */
+.food-menu .container-menu-food {
+    display: grid;
+    grid-template-columns: auto;
+}
+
+.food-menu .container-menu-food .box-food {
+    width: 90%;
+    margin: 1rem auto;
+    background-color: #fff;
+    padding: 1rem;
+    outline: 1px solid rgb(170, 169, 169);
+    position: relative;
+    padding-bottom: 2rem;
+}
+
+.food-menu .container-menu-food .box-food .food {
+    color: #666666;
+    font-size: 1.3rem;
+}
+
+.food-menu .container-menu-food .box-food .text-about-food {
+    color: #666666;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+
+
+/* contant food styles */
+.food-menu .container-menu-food .box-food .box-contact-text {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+}
+
+
+.food-menu .container-menu-food .box-food .box-contact-text .contant {
+    color: #EB3007;
+}
+
+.food-menu .container-menu-food .box-food .box-contact-text .contant-text {
+    color: #a7a6a6;
+}
+
+
+/* price menu food styles */
+.food-menu .container-menu-food .box-food .price {
+    position: absolute;
+    top: 0.2rem;
+    left: 0.2rem;
+    background-color: #EB3007;
+    outline: 1px solid #EB3007;
+    padding: 0.5rem;
+    color: #fff;
+    outline-offset: 0.2rem;
+    font-weight: bold;
+}
+
+
+
+
+
+/* chef section styles */
+.chef-section .first-box-chef {
+    position: relative;
+    display:flex;
+}
+
+.chef-section .first-box-chef .chef {
+    width:50%;
+}
+
+.chef-section .first-box-chef .bk-first-section {
+    width: 19rem;
+    height:16rem;
+    background-color:#eb3107af;
+    position: absolute;
+    z-index: -30;
+    transform:translate(6rem , 6rem) skew(20deg);
+    border-radius:3rem;
+    outline: 2px solid #eb3107af;
+    outline-offset: 0.2rem;
+}
+
+/* img chef styles */
+.chef-section .first-box-chef .img-chef {
+    width:100%;
+    transform:translate(-1rem , 1.5rem);
+    scale:1.5;
+}
+
+/* name and job chef styles */
+.chef-section .first-box-chef .chef .name-chef {
+    transform:translate(-2rem , 5rem);
+    font-size: 1.4rem;
+}
+
+.chef-section .first-box-chef .chef .job-chef {
+    transform:translate(-2.7rem , 5.5rem);
+    font-size: 1;
+    color:#000000bf;
+}
+
+
+/* about text chef styles */
+.chef-section .first-box-chef .about-chef {
+    width:50%;
+    font-size: 0.9rem;
+    margin: 0.7rem;
+    line-height: 2;
+    margin-top: 2rem;
+    margin-left: 3rem;
+}
+
+
+/* emza styles */
+.chef-section .first-box-chef .emza-chef {
+    width: 60%;
+    transform: translateX(-4rem);
+} 
+
+
+
+
+
+
+
+/* title section */
+.chef-section .title-page {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.chef-section .title-page .text-title {
+    font-weight:bold;
+    color:#EB3007;
+    margin-bottom: 1rem;
+}
+
+.chef-section .title-page .title {
+    font-size: 1.8rem;
+    margin-bottom:1rem;
+}
+
+
+
+/* head chef box styles */
+.chef-section .second-box-chef {
+    display:flex;
+}
+
+/* about head chef */
+.chef-section .second-box-chef .about-head-chef .h-chef-name {
+    transform:translate(-3rem , 2rem);
+    margin-bottom: 0.2rem;
+    font-size: 1.4rem;
+    color:#EB3007;
+}
+
+.chef-section .second-box-chef .about-head-chef .h-chef-job {
+    transform:translate(-3rem , 2rem);
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.chef-section .second-box-chef .about-head-chef .h-chef-about {
+    transform:translate(-3rem , 2rem);
+    width:80%;
+}
+
+
+
+.chef-section .second-box-chef .about-head-chef + .img-head-chef {
+    width:50%;
+}
+
+
+
+
+/* img head chef  styles*/
+.chef-section .img-head-chef {
+    position:relative;
+}
+.chef-section .img-head-chef .bk-head-chef {
+    width:120%;
+    height:10rem;
+    background-color: #f14d28;
+    position: absolute;
+    transform: translate(5rem ,5rem) skew(-20deg);
+    z-index:-999;
+    border-radius:0.5rem;
+}
+
+.chef-section .img-head-chef .img-h-chef {
+    width:10rem;
+}
+
+
+
+
+
+
+/* section form styles */
+.section-form {
+    background: url(./images/orange-yellow-gradient-bk-form.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding:3rem;
+}
+
+.section-form .form {
+    padding-top: 2rem;
+    display:grid;
+    grid-template-columns:repeat(2 , 1fr);
+    grid-gap: 2rem;
+    background-color: #E0E0E0;
+    padding:1.5rem;
+    width:80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    border-radius: 1.5rem ;
+}
+
+
+
+/* box input form styles */
+.section-form .form .box-input {
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    width: 100%;
+}
+
+.section-form .form .box-input .input-container {
+    width: 90%;
+}
+
+
+.section-form .form .box-input .title-form {
+    font-family: Babymug;
+    text-align: center;
+    margin: 1rem;
+    margin-top: 2rem;
+    font-size: 2rem;
+}
+
+
+/* input styles */
+.section-form .form .box-input .input {
+    margin-top: 2.8rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    width:100%;
+}
+
+/* textaea form style */
+.section-form .form .box-input .textarea-box {
+    width: 90%;
+}
+
+
+.section-form .form .box-input .input .input-item {
+    outline:none;
+    padding:0.7rem;
+    border:none;
+    background-color: #EFEFEF;
+    border-radius: 0.4rem;
+    transition: all 0.3s;
+    box-shadow: 0 3px 1px rgba(130, 129, 129, 0.456);
+    width: 100%;
+}
+
+.section-form .form .box-input .input .input-item:focus {
+    box-sizing:border-box;
+    background-color: #FEFEFE;
+    box-shadow: none;
+}
+
+
+/* icon input styles */
+.section-form .form .box-input .input i:not(.icon-text) {
+    position:absolute;
+    top: -70%;
+    font-size: 1.2rem;
+    transition: all 0.3s;
+    right: 3%;
+}
+
+
+.section-form .form .box-input .input .input-item:focus + i {
+    color:#EB3007;
+    font-size: 1.4rem;
+}
+
+
+
+/* label input styles */
+.section-form .form .box-input .input label:not(.label-textarea) {
+    position:absolute;
+    top: -65%;
+    right:15%;
+    user-select:none;
+    transition: all 0.3s;
+}
+
+
+
+.section-form .form .box-input .input .input-item:focus ~ label {
+    word-spacing:2px;
+    color:#EB3007;
+    font-size: 1.1rem;
+}
+
+
+/* textarea form text style */
+.section-form .form .box-input .input .textarea-form {
+    outline:none;
+    padding:0.7rem;
+    border:none;
+    background-color: #EFEFEF;
+    border-radius: 0.4rem;
+    transition: all 0.3s;
+    box-shadow: 0 3px 1px rgba(130, 129, 129, 0.456);
+    width:100%;
+    height:5rem;
+    margin-top: 0.5rem;
+}
+
+
+.section-form .form .box-input .input .textarea-form:focus {
+    background-color: #FEFEFE;
+    box-shadow: none;
+}
+
+.section-form .form .box-input .input .icon-text {
+    position:absolute;
+    top: -30%;
+    font-size: 1.2rem;
+    transition: all 0.3s;
+    right: 3%;
+}
+
+.section-form .form .box-input .input .label-textarea {
+    position:absolute;
+    top: -30%;
+    right:15%;  
+    transition: all 0.3s;
+}
+
+/* change style focus input and change i , label */
+.section-form .form .box-input .input .textarea-form:focus ~ .icon-text {
+    color:#EB3007;
+    font-size: 1.4rem;
+}
+
+
+.section-form .form .box-input .input .textarea-form:focus ~ .label-textarea {
+    word-spacing:2px;
+    color:#EB3007;
+    font-size: 1.1rem;
+}
+
+
+
+
+/* button reservetion form styles */
+.section-form .form .box-input .btn-reservetion {
+    color:#fff;
+    margin-top: 1rem;
+    padding:0.3rem 1.5rem;
+    border:none;
+    font-weight: bold;
+    word-spacing:2px;
+    font-size: 1rem;
+    position:relative;
+    overflow:hidden;
+    z-index:200;
+    color:#000;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+
+
+.section-form .form .box-input .btn-reservetion::before {
+    content: "";
+    position:absolute;
+    width:120%;
+    height:120%;
+    background-color: #e60b0b;
+    left:0;
+    top:0;
+    animation: button-rotate 10s infinite alternate linear;
+    transition:all 0.3s ;
+    border-radius: 0.5rem;
+    z-index: -1;
+    backdrop-filter: blur(10px);
+    filter:blur(10px);
+}
+
+
+/* create animation for button */
+@keyframes button-rotate {
+    0% {
+        background-color:#9AC1F0;
+    }
+
+    20% {
+        background-color:#73F796;
+    }
+
+    40% {
+        background-color: #9EE54A;
+    }
+
+    60% {
+        background-color: #E2642C;
+    }
+
+    80% {
+        background-color: #F5C043;
+    }
+}
+
+
+
+
+
+
+/* gallery food section styles  */
+.gallery-food {
+    display:grid;
+    grid-template-columns: repeat( 2 , 1fr);
+    gap:2rem;
+    padding:2rem 1rem;
+}
+
+
+/* title gallerry food */
+.gallery-food .title-gallery {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.gallery-food .title-gallery .text-title {
+    color:#EB3007;
+    font-size:1rem; 
+    font-weight:bold;
+}
+
+.gallery-food .title-gallery .title {
+    font-size:1.5rem;
+    margin-top: 1rem;
+}
+
+/* img gallery */
+.gallery-food .box-img {
+    position:relative;
+}
+.gallery-food .box-img img {
+    width:100%;
+    aspect-ratio: 3/4;
+    border-radius:3rem;
+    position:relative;
+}
+
+
+
+/* add text for img gallery */
+.gallery-food .box-img::before {
+    position:absolute;
+    content:attr(data-name-food);
+    font-size: 1.2rem;
+    z-index: 1;
+    color:#EB3007;
+    bottom:10%;
+    left:50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    background-color: #fff;
+    padding:0.5rem;
+    border-radius:1.2rem;
+}
+
+
+/* end text gallery food styles */
+.gallery-food .end-text {
+    display:flex;
+    align-items:center;
+}
+
+
+
+
+
+/* comment users page styles */
+.comment-users {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    background: url(./images/bk-orange.svg);
+    background-repeat: no-repeat;
+}
+
+/* title page styles */
+.comment-users .box-title {
+    text-align:center;
+}
+
+.comment-users .box-title p {
+    color:#EB3007;
+    margin-bottom:1rem;
+    font-weight:bold;
+}
+
+.comment-users .box-title h4 {
+    font-size:1.5rem;
+}
+
+
+/* comment box user styles */
+.comment-users .parent-box {
+    display:grid;
+    grid-template-columns: 1fr;
+    margin-top: 2rem;
+    justify-content:center;
+    overflow:hidden;
+}
+
+.comment-users .parent-box .box-commnet {
+    width: 70%;
+    margin:0 auto;
+    box-shadow: 0 0 10px rgb(151, 150, 150);
+    padding: 2rem;
+    margin-top:2rem;
+    position:relative;
+    margin-bottom: 1rem;
+    border-radius:0.5rem;
+}
+
+/* user comment img styles */
+.comment-users .parent-box .box-commnet .user-img {
+    width:100%;
+    transform:translateY(-2rem);
+    position: relative;
+    border-bottom-left-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+}
+
+.comment-users .parent-box .box-commnet .user-img::before {
+    content:"";
+    position:absolute;
+    width:18.5rem;
+    height:18.5rem;
+    border-radius:30% 70% 70% 30% / 30% 45% 55% 70%;
+    background-image: linear-gradient(to right, #fa709a 0%, #fee140 100%);
+    z-index:-1000000;
+    left: 50%;
+    transform:translate(-50%,3rem);
+}
+
+
+
+.comment-users .parent-box .box-commnet .user-img img {
+    width:100%;
+    aspect-ratio : 3/4;
+    z-index: 1000;
+    object-fit:cover;
+    object-position: center;
+}
+
+
+
+
+/* icon double quotes box comment styles  */
+.comment-users .parent-box .box-commnet .icon-quotes {
+    position: absolute;
+    left:2rem;
+    font-size:3rem;
+    transform:translateY(-1.5rem);
+}
+
+
+/* text comment user  styles*/
+.comment-users .parent-box .box-commnet .text-comment-user {
+    margin-top:3rem;
+    color:rgb(77, 76, 76);
+    line-height:2;
+}
+
+
+
+
+/* icon and about comment styles */
+.comment-users .parent-box .box-commnet .icon-about-comment {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top: 3rem;
+}
+
+
+/* name and job user styles */
+.comment-users .parent-box .box-commnet .icon-about-comment .name-job-user p:first-child {
+    color:#EB3007;
+    font-size: 1.2rem;
+}
+
+.comment-users .parent-box .box-commnet .icon-about-comment .name-job-user p:last-child {
+    font-weight: bolder;
+}
+
+
+
+/* box icon app styles */
+.comment-users .parent-box .box-commnet .icon-about-comment .icon-app-box a {
+    text-decoration: none;
+    color:#e60b0b;
+    font-size:1.5rem;
+}
+
+
+
+
+/* blog section  */
+.blog {
+    margin-top:3rem;
+    background: url(./images/restaurant-blog.webp) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 3rem;
+}
+
+/* box title styling */
+.blog .title {
+    text-align: center;
+    color:#fff;
+    font-size: 2rem;
+}
+
+
+/* container blog styling */
+.blog .continer-blog {
+    display: grid;
+    grid-template-columns: repeat(1 , auto);
+    justify-content: center;
+}
+
+
+/* blog box styling */
+.blog .continer-blog .blog {
+    margin:2rem;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 2rem 1.5rem;
+}
+
+.blog .continer-blog .blog h4 {
+    color:#fff;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.blog .continer-blog .blog p {
+    color:#ffffffe6;
+    margin-bottom: 1rem;
+}
+
+
+/* btn about blog text */
+.blog .continer-blog .blog .btn-about {
+   background: none;
+   color:#EB3007;
+   border:none;
+   background-color: #fff;
+   padding:0.5rem 1rem;
+   border-radius:0.4rem;
+   margin-top: 1rem;
+}
+
+
+
+
+/* footer page styles */
+footer {
+    background:url(./images/black-footer-background.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+    padding-bottom: 8rem;
+    overflow-x: hidden; 
+    width: 100%;
+}
+
+
+/* logo img and background orangee footer styling*/
+footer .bk-logo-box {
+    position: relative;
+    overflow-x: hidden; 
+    width: 100%;
+}
+footer .bk-logo-box::before {
+    content: url(./images/icons8-hamburger-100.png);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(-10%);
+    scale: 0.9;
+}
+
+
+/* logo rayka styling */
+footer .logo-rayka {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+/* parent box contact and others */
+footer .items-footer-container {
+    display: grid;
+    grid-template-columns: 55% 45%;
+    margin-top: 1rem;
+}
+
+
+/* contact box styling */
+footer .items-footer-container .contact-box {
+    padding: 1rem;
+}
+
+footer .items-footer-container .contact-box .title-box {
+    font-size: 1.2rem;
+    text-align: center;
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+footer .items-footer-container .contact-box .title-box::before {
+    content: "";
+    border-bottom: 5px solid #EB3007;
+    position: absolute;
+    width: 150px;
+    bottom: -20%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 5rem;
+}
+
+
+
+/* box items contact us styling */
+footer .items-footer-container .container-items-contactUs {
+    /* فعلا خالی هستش */
+    /* این استایل الکی هستش */
+    z-index: 1;
+}
+
+
+footer .items-footer-container .container-items-contactUs .box-items {
+    margin-bottom: 1rem;
+}
+
+footer .items-footer-container .container-items-contactUs .box-items p:first-child {
+    font-size: 1.1rem;
+    position: relative;
+    margin-right: 1rem;
+}
+
+footer .items-footer-container .container-items-contactUs .box-items p:first-child::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 22px;
+    background-color: #EB3007;
+    right: -1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 5rem;
+}
+
+footer .items-footer-container .container-items-contactUs .box-items p:last-child {
+    color: #9a9a9a;
+}
+
+
+
+/* clock work and reservation box styling */
+footer .items-footer-container .container-clock {
+    padding: 1rem;
+}
+
+/* clock work box styling */
+footer .items-footer-container .container-clock .clock-box {
+    /* این استایل الکی است */
+    z-index: 1;
+}
+
+footer .items-footer-container .container-clock .clock-box h5 {
+    font-size: 1.2rem;
+    position: relative;
+    text-align: center;
+}
+
+footer .items-footer-container .container-clock .clock-box h5::before {
+    content: "";
+    border-bottom: 5px solid #EB3007;
+    position: absolute;
+    width: 150px;
+    bottom: -20%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 5rem;
+}
+
+
+footer .items-footer-container .container-clock .clock-box .clock-item {
+    margin-top: 1rem;
+    line-height: 2;
+}
+
+
+/* link reservation styling */
+footer .items-footer-container .container-clock .link-reservation {
+    text-decoration: none;
+    color: #e60b0b;
+}
+
+
+
+/* icon and text end web styling */
+footer .icon-text-container {
+    background: #EB3007;
+    border-radius: 64% 36% 69% 31% / 41% 42% 58% 59% ;
+    width: 80%;
+    height: 370px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* sub text footer */
+footer .icon-text-container .sub-text-footer {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+
+footer .icon-text-container .box-icons-id {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f7461e;
+    gap: 2rem;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    align-items: center;
+}
+
+footer .icon-text-container .box-icons-id i {
+    font-size: 1.3rem;
+}
+
+
+footer .icon-text-container .box-icons-id a {
+    font-family: Franklin Gothic;
+    text-decoration: none;
+    color: #fff;
+    margin-left: .2rem;
+}
+
+
+/* text end footer styling */
+footer .text-end {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 1rem;
+}
+
+footer .text-end p:first-child {
+    font-weight: bold;
+} 
+
+footer .text-end p:last-child {
+    font-family: Franklin Gothic;
+}
+
+footer .text-end span {
+    color: #e60b0b;
+}
+
+
+
+
+
+
+
+
+
+
+/* *********** responsive styling ******** */
+@media screen and (width > 450px) {
+    .chef-section .second-box-chef .about-head-chef .h-chef-about {
+        padding-bottom: 2rem;
+    }
+
+
+    /* box color gradient in comment users section */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        width: 16rem;
+        height:16rem;
+    }
+}
+
+
+
+
+/* 450 px < width styling */
+@media screen and (width <= 450px) {
+    
+    /* chef section styling */
+    .chef-section {
+        padding-bottom: 3rem;
+    }
+
+
+    /* box color gradient in comment users section */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        width: 13rem;
+        height:13rem;
+    }
+
+    /* text end  footer styling */
+    footer .text-end {
+        font-size: 0.9rem;
+    } 
+}
+
+
+
+
+
+
+
+
+
+@media screen and (width <= 430px) {
+
+    /* section form styles */
+    .section-form {
+        padding: 2rem;
+    }
+
+    /* img comment users styling */
+    .comment-users .parent-box .box-commnet .user-img {
+        width:100%;
+        transform:translateY(-2rem);
+        position: relative;
+        border-bottom-left-radius: 2rem;
+        border-bottom-right-radius: 2rem;
+    }
+    
+    .comment-users .parent-box .box-commnet .user-img::before {
+        content:"";
+        position:absolute;
+        width:13rem;
+        height:13rem;
+        border-radius:30% 70% 70% 30% / 30% 45% 55% 70%;
+        background-image: linear-gradient(to right, #fa709a 0%, #fee140 100%);
+        z-index:-1000000;
+        left: 50%;
+        transform:translate(-50%,3rem);
+    }
+
+
+
+    /* icon and text container footer styling  */
+    footer .icon-text-container {
+        width: 85%;
+        height: 400px;
+    }
+}
+
+
+
+
+
+
+
+@media screen and (width <= 400px) {
+
+    /* img chef box styling */
+    .chef-section .first-box-chef .img-chef {
+        transform:translate(-1rem , 1.5rem);
+        scale:1.8;
+        width:100%;
+}
+
+    /* form reservation styling */
+    .section-form .form {
+        width: 95%;
+    }
+
+
+
+    /* gallery section styling */
+    .gallery-food .title-gallery .title {
+        font-size: 1.3rem;
+    }
+
+
+
+
+    /* box color gradient in comment users section */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        width: 10rem;
+        height:10rem;
+    }
+    
+    /* user image comment  */
+    .comment-users .parent-box .box-commnet .user-img {
+        border-bottom-left-radius:5rem;
+        border-bottom-right-radius:5rem;
+    }
+
+    /* icon and job user comment style */
+    .comment-users .parent-box .box-commnet .icon-about-comment {
+        display: flex;
+        flex-direction: column;
+        margin-top: 1rem;
+        text-align: center;
+    }
+
+    .comment-users .parent-box .box-commnet .icon-about-comment .icon-app-box {
+        margin-top: 0.5rem;
+    }
+
+
+    /* logo img and background orangee footer styling*/
+    footer .bk-logo-box {
+        position: relative;
+}
+    footer .bk-logo-box::before {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%) translateY(-20%);
+        scale: 0.7;
+        content: url(./images/icons8-hamburger-100.png);
+}
+
+    /* end text footer */
+    footer .text-end {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        line-height: 2.1;
+    }
+}
+
+
+
+
+
+
+
+@media screen and (width <= 385px) {
+
+    /* icon menu bar style */
+    header .menu-bar .menu-container ul li a i {
+        font-size: 1.2rem;
+    }
+
+
+
+    /* option page box style */
+    main .option-page {
+        display: grid;
+        grid-template-columns: repeat(1 , 1fr);
+    }
+
+    /* gallery food section styles  */
+    .gallery-food {
+        display:grid;
+        grid-template-columns: repeat( 1 , 1fr);
+        gap:2rem;
+        padding:2rem 1rem;
+}
+
+
+    .gallery-food .box-img {
+        width:70%;
+        position: relative;
+        left: -50%;
+        transform: translateX(50%);
+    }
+    .gallery-food .box-img img {
+        aspect-ratio: 3/3;
+        border-radius:3rem;
+        position:relative;
+}
+
+    /* img chef box styling */
+    .chef-section .first-box-chef .img-chef {
+        transform:translate(-1rem , 1.5rem);
+        position: relative;
+        scale:1.8;
+        width:100%;
+}
+
+
+    /* form reservation styling */
+    .section-form .form {
+        width: 100%;
+    }
+
+
+    /* text in food gallery image */
+    .gallery-food .box-img::before {
+        font-size: 1rem;
+    }
+
+
+
+       /* box color gradient in comment users section */
+       .comment-users .parent-box .box-commnet .user-img::before {
+        width: 10rem;
+        height:10rem;
+    }
+
+
+    /* icon and text container footer styling  */
+    footer .icon-text-container {
+        width: 87%;
+        height: 400px;
+    }
+}
+
+
+
+
+
+
+
+@media screen and (width <= 360px) {
+
+    /* img chef box styling */
+    .chef-section .first-box-chef .img-chef {
+        transform:translate(-1rem , 1.5rem);
+        scale:1.8;
+        width:100%;
+    }
+
+
+    /* box color gradient in comment users section */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        width: 9rem;
+        height:9rem;
+    }
+
+
+
+
+
+
+    /* logo hamburger footer styling */
+    footer .bk-logo-box::before {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%) translateY(-25%);
+        scale: 0.7;
+        content: url(./images/icons8-hamburger-100.png);
+}
+
+
+    /* box icon id style */
+    footer .icon-text-container {
+        width: 90%;
+        height: 390px;  
+    }
+
+} 
+
+
+
+
+
+
+@media screen and (width <= 338px) {
+
+    /* name restraunt header styling */
+    header .text-header .name-restruant-text {
+        font-size: 2.5rem;
+    }
+
+    /* chef section styles */
+
+    .chef-section .first-box-chef .img-chef {
+        scale: 2;
+        margin-bottom: 1rem;
+    }
+
+    .chef-section .first-box-chef .about-chef {
+        font-size: 0.8rem;
+        transform: translateX(-10%);
+    }
+
+
+    /* head chef section styling */
+
+    .chef-section .second-box-chef .about-head-chef .h-chef-about {
+        font-size: 0.8rem;
+        width: 75%;
+    }
+
+    .chef-section .second-box-chef .about-head-chef .img-h-chef {
+        margin-left: 1rem;
+    }
+
+
+    /* form section styling */
+    .section-form {
+        padding: 2rem;
+    }
+    .section-form .form {
+        width: 100%;
+    }
+
+    /* user image in comment users box */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        content:"";
+        position:absolute;
+        width:10.5rem;
+        height:10.5rem;
+        border-radius:30% 70% 70% 30% / 30% 45% 55% 70%;
+        background-image: linear-gradient(to right, #fa709a 0%, #fee140 100%);
+        z-index:-1000000;
+        left: 50%;
+        transform:translate(-50%,3rem);
+    }
+
+
+
+    /* box icon id style */
+    footer .icon-text-container {
+        width: 95%;
+        height: 420px;  
+    }
+}
+
+
+
+
+@media screen and (width <= 329px) {
+    header .menu-bar .menu-container {
+        padding: 0.5rem;
+    }
+    header .menu-bar .menu-container ul li a i {
+        font-size: 1rem;
+    } 
+
+    /* bg in img user comment stye */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        width:9rem;
+        height:9rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* responsive for width < 570px */
+@media screen and (width > 570px) {
+    
+
+    /* bk first box in chefs section styling */
+    .chef-section .first-box-chef .bk-first-section {
+        width: 19rem;
+        height:16rem;
+        background-color:#eb3107af;
+        position: absolute;
+        z-index: -30;
+        transform:translate(5rem , 6rem) skew(20deg);
+        border-radius:3rem;
+        outline: 2px solid #eb3107af;
+        outline-offset: 0.2rem;
+    }
+
+
+    /* job chef style */
+    .chef-section .first-box-chef .chef .job-chef {
+        transform:translate(-2.7rem , 4.5rem);
+        font-size: 1;
+        color:#000000bf;
+    }
+
+
+    /* gallery food section styles  */
+    .gallery-food:not(.end-text ) {
+        display:grid;
+        grid-template-columns: repeat( 3 , 1fr);
+        gap:2rem;
+        padding:2rem 1rem;
+    }
+
+
+    /* title gallerry food */
+    .gallery-food .title-gallery .title {
+        font-size: 1.3rem;
+    }
+
+    /* end text gallery food styles */
+    .gallery-food .end-text {
+        display: none;
+}
+
+
+
+    /* blog section styling */
+
+    /* container blog styling */
+    .blog .continer-blog {
+        display: grid;
+        grid-template-columns: repeat(2 , 1fr);
+    }
+
+    /* blog box styling */
+    .blog .continer-blog .blog {
+        margin: 1rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .blog .continer-blog .blog {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .blog .continer-blog .blog .btn-about {
+        display: flex;
+        align-items: flex-end;
+    }
+    /* .blog .continer-blog .blog .btn2 ,.blog .continer-blog .blog .btn4 {
+        transform: translateY(3rem);
+    }   */
+
+
+
+    /* icon and text end web styling */
+    footer .icon-text-container {
+        width: 70%;
+        height: 420px;
+}    
+    
+}
+
+
+
+
+/* responsive for width < 600px */
+@media screen and (width > 600px) {
+    /* label input styles */
+    .section-form .form .box-input .input label:not(.label-textarea) {
+        position:absolute;
+        top: -65%;
+        right:11%;
+        user-select:none;
+        transition: all 0.3s;
+}
+
+    .section-form .form .box-input .input .label-textarea {
+        position:absolute;
+        top: -30%;
+        right:11%;  
+        transition: all 0.3s;
+}
+
+
+    /* box color gradient in comment users section */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        width: 20rem;
+        height:20rem;
+    }
+
+} 
+
+
+
+/* responsive for width < 610px */
+@media screen and (width > 610px)  {
+    
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+        scale: 1.2;
+    }
+}
+
+
+/* responsive for width < 630px */
+@media screen and (width > 630px) {
+
+    /* name and job chef style */
+    .chef-section .first-box-chef .name-chef {
+        position: relative;
+        top: -2rem;
+    }
+    .chef-section .first-box-chef .job-chef {
+        position: relative;
+        top: -2rem;
+    }
+
+
+    /* box comment users style */
+    .comment-users .parent-box {
+        display:grid;
+        grid-template-columns: repeat( 2 , 1fr);
+        gap: 1rem;
+    } 
+
+    .comment-users .parent-box .box-commnet {
+        width: 90%;
+        margin: 2rem auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    /* icon quotes user text style*/
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        color: #222222;
+        transform: translateY(16rem);
+    }
+
+
+    /* bg in img user comment stye */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        content:"";
+        position:absolute;
+        width:13.5rem;
+        height:13.5rem;
+        border-radius:30% 70% 70% 30% / 30% 45% 55% 70%;
+        background-image: linear-gradient(to right, #fa709a 0%, #fee140 100%);
+        z-index:-1000000;
+        left: 50%;
+        transform:translate(-50%,3rem);
+    }
+
+
+    /* text user comment style */
+    .comment-users .parent-box .box-commnet .text-comment-user {
+        text-align: justify;
+    }
+
+
+    /* icon and app link user comment style */
+    .comment-users .parent-box .box-commnet .icon-about-comment {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+} 
+
+
+
+@media screen and (width <= 680px) {
+    /* display none for nav width < 680*/
+    nav {
+        display: none;
+    }
+}
+
+
+
+
+
+/* responsive for width < 680px */
+@media screen and (width >= 680px){
+    /* hide menu in width < 680px */
+    header .menu-bar  {
+        display: none;
+    }
+
+
+    /* new menu in width < 680px styling*/
+    nav {
+        display: flex;
+        justify-content: space-evenly;
+        margin-block-start:1.5rem;
+        position: fixed;
+        width: 90%;
+        background: rgba(61, 61, 61, 0.25);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+        padding: 1rem;
+        z-index: 100000;
+        align-items: center;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 0.5rem;
+    }
+
+
+    /* logo resraunt_rayka styling */
+    nav .logo-rayka {
+        width: 20%;
+    }
+
+    /* container list menu styling */
+    nav .container-list {
+        display: flex;
+        gap: 1.5rem;
+        align-items: center;
+    }
+
+
+    nav .container-list li {
+        display: flex;
+        align-items: center;
+    }
+
+
+    nav .container-list a {
+        color: rgb(255, 255, 255);
+        text-decoration: none;
+        font-size: 0.9rem;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.5s;
+    }
+
+    nav .container-list a::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 2px;
+        background:#e60b0b;
+        bottom: -1%;
+        left: -100%;
+        transition: all 1s;
+    }
+
+    nav .container-list a:hover::before {
+        left: 0;
+    }
+
+    nav .container-list a:hover {
+        color:#EB3007;
+    }
+
+
+
+    /* btn contact Us styling */
+    nav .btn-call {
+        background-color: #fff;
+        border: none;
+        padding-block: 0.1rem;
+        padding-inline: 1rem;
+        border-radius: 0.3rem;
+        position: relative;
+    }
+
+    nav .btn-call::before {
+        position: absolute;
+        content: "";
+        background: linear-gradient(
+            45deg ,
+            #EB3007 ,
+            #e7eb07 ,
+            #a3eb07
+        );
+        inset: -3px;
+        z-index: -10;
+        border-radius: 0.3rem;
+        animation: hue 5s alternate infinite;
+    }
+
+
+    /* create animation for btn */
+    @keyframes hue {
+        100% {
+            filter: hue-rotate(360deg);
+        }
+    }
+
+    nav .btn-call a  {
+        text-decoration: none;
+        color: #000;
+    }
+
+
+
+
+    /* text header styles */
+    header .text-header .welcome-text {
+        margin-top: 5rem;
+    }
+
+
+    /* section menu styles */
+    .food-menu .container-menu-food {
+        display: grid;
+        grid-template-columns: repeat(2 , 1fr);
+    }
+
+
+    .chef-section .first-box-chef .bk-first-section {
+    width: 19rem;
+    height:16rem;
+    background-color:#eb3107af;
+    position: absolute;
+    z-index: -30;
+    transform:translate(2.5rem , 6rem) skew(20deg);
+    border-radius:3rem;
+    outline: 2px solid #eb3107af;
+    outline-offset: 0.2rem;
+    }
+
+
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+        scale: 1.2;
+    }
+
+
+    /* name and job chef styles */
+    .chef-section .first-box-chef .chef .name-chef {
+        transform:translate(-3rem , 5rem);
+    }
+
+    .chef-section .first-box-chef .chef .job-chef {
+        transform:translate(-3rem , 4.5rem);
+    }
+
+
+    /* heleper head chef img styling */
+    .chef-section .img-head-chef .img-h-chef {
+        width:12rem;
+    }
+
+
+
+    
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translateY(18rem);
+    }
+
+
+
+    /* footer styling */
+    footer {
+        padding-bottom: 1rem;
+    }
+
+    /* homberger img in sub footer */
+    footer .bk-logo-box::before {
+        transform: translate(-50% , 1rem);
+    }
+}
+
+
+
+
+
+/* responsive for width < 710px */
+@media screen and (width <= 710px) {
+    /* image  hide in width < 710*/
+    main .aboutUs-container .textus-container .image-aboutUs {
+        display: none;
+    }
+}
+
+
+
+/* responsive for width > 710px */
+@media screen and (width >= 710px) {
+    /* create new image in about us section  */
+    main .aboutUs-container .textus-container .box-text-image {
+        display: grid;
+        grid-template-columns: repeat( 2 , 1fr);
+        align-items: center;
+        gap: 1rem;
+    }
+
+    /* image about us styling */
+    main .aboutUs-container .textus-container .box-text-image .image-aboutUs {
+        width: 100%;
+        border-radius: 79% 21% 69% 31% / 41% 56% 44% 59%   ;
+        height: 90%;
+    }
+
+
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+        width:100%;
+        transform:translate(-1rem , -1rem);
+        scale:1.3;
+}
+
+    /* name and job chef style */
+    .chef-section .first-box-chef .name-chef {
+        position: relative;
+        top: -4rem;
+}
+    .chef-section .first-box-chef .job-chef {
+        position: relative;
+        top: -4rem;
+}
+
+}
+
+
+
+/* responsive for width < 7300px */
+@media screen and (width >= 730px) {
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        position: absolute;
+        left:2rem;
+        font-size:3rem;
+        transform:translateY(20rem);
+    }
+} 
+
+
+
+@media screen and (width >= 780px){
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+        width:100%;
+        transform:translate(-1rem , -1rem);
+        scale:1.2;
+}
+
+
+    /* icon double quotes box comment styles  */
+        .comment-users .parent-box .box-commnet .icon-quotes {
+            transform: translateY(22rem);
+    }
+
+}  
+    
+
+
+
+
+
+
+
+
+@media screen and (width >= 800px) {
+
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+        width:100%;
+        transform:translate(-0.7rem , -1rem);
+        scale:1.2;
+}
+
+    /* helper head chef image styling */
+    .chef-section .img-head-chef .img-h-chef {
+        width:15rem;
+        transform: translateX(2rem);
+    }
+    
+
+    /* title in comment users section styling */
+    .comment-users .box-title p {
+        color:#EB3007;
+        margin-bottom:1rem;
+        font-weight:bold;
+        margin-block-start: 2rem;
+    }
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translateY(22rem);
+    }
+}
+
+
+
+
+
+@media screen and (width >= 850px) {
+
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+        width:100%;
+        transform:translate(0 , -1.5rem);
+        scale:1.1;
+}
+
+
+    /* name and job chef style */
+    .chef-section .first-box-chef .name-chef {
+        position: relative;
+        top: -6rem;
+}
+    .chef-section .first-box-chef .job-chef {
+        position: relative;
+        top: -6rem;
+}
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translateY(25rem);
+    }
+
+}
+
+
+
+@media screen and (width >= 900px) {
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+        width:100%;
+        transform:translate(1.3rem , -2rem);
+        scale:1.2;
+}
+
+
+    .chef-section .first-box-chef .bk-first-section {
+        width: 21rem;
+        height:18rem;
+        transform:translate(4.5rem , 5rem) skew(20deg);
+}
+
+
+    /* about text chef styles */
+    .chef-section .first-box-chef .about-chef {
+        width:50%;
+        font-size: 1.2rem;
+        margin: 0.7rem;
+        line-height: 2;
+        margin-top: 2rem;
+        margin-left: 3rem;
+}
+
+
+
+
+    /* name and job h-chef  */
+    .chef-section .second-box-chef .about-head-chef .h-chef-name {
+        font-size: 1.5rem;
+    }
+
+    .chef-section .second-box-chef .about-head-chef .h-chef-job {
+        font-size: 0.9rem;
+    }
+
+    /* about head chef */
+    .chef-section .second-box-chef .about-head-chef .h-chef-about {
+        font-size: 1.3rem;
+    }
+
+
+
+    /* bk back in image user at comment user section */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        content:"";
+        width:18.5rem;
+        height:18.5rem;
+    }
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translateY(27rem);
+    }
+}  
+
+
+
+
+
+
+@media screen and (width >= 920px) {
+
+    /* bk under img chef style */
+    .chef-section .first-box-chef .bk-first-section {
+        width: 25rem;
+        height:20rem;
+        transform:translate(6rem , 6rem) skew(20deg);
+    }
+    
+
+    /* form resevation style */
+    .section-form .form {
+        width: 50%;
+    }
+
+
+    /* form link app contact us style */
+    footer .icon-text-container .box-id {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+} 
+
+
+
+
+@media screen and (width >= 950px) {
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translateY(28rem);
+    }
+}
+
+
+
+
+
+
+
+@media screen and (width >= 980px) {
+
+    /* form resevation style */
+    .section-form .form {
+        width: 60%;
+    }
+
+
+
+    /* img comment users styling */
+    .comment-users .parent-box .box-commnet .user-img {
+        width: 90%;
+    }
+
+
+ /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translateY(27rem);
+    }
+}
+
+
+
+
+
+ 
+
+@media screen and (min-width: 1021px) {
+    
+    .section-form {
+        display: flex;
+        gap: 2rem;
+    }
+
+
+
+    /* box input form styles */
+    .section-form .form .box-input .input-container {
+        display: grid;
+        grid-template-columns: repeat(2 , 1fr);
+        width: 100%;
+        gap: 1rem;
+    }
+
+    /* textaea form style */
+    .section-form .form .box-input .textarea-box {
+        display: block;
+        width: 100%;
+    }
+
+
+
+
+    /* img burger in form styling */
+    .section-form .img-box {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+
+    .section-form .img-box::before {
+        content: "";
+        position: absolute;
+        width: 25rem;
+        height: 25rem;
+        background: linear-gradient(90deg, #f8ff00 0%, #3ad59f 100%);
+        border-radius: 30% 70% 62% 38% / 41% 49% 51% 59%  ;
+    }
+
+    .section-form .img-box img {
+        width: 70%;
+        z-index: 20;
+        filter: drop-shadow(20px 20px 10px);
+    }
+
+
+
+    /* icon input styles */
+    .section-form .form .box-input .input i:not(.icon-text) {
+        position:absolute;
+        top: -70%;
+        font-size: 1.2rem;
+        transition: all 0.3s;
+        right: 3%;
+}
+
+
+    .section-form .form .box-input .input .input-item:focus + i {
+        color:#EB3007;
+        font-size: 1.4rem;
+}
+
+
+
+/* label input styles */
+    .section-form .form .box-input .input label:not(.label-textarea) {
+        position:absolute;
+        top: -65%;
+        right:15%;
+        user-select:none;
+        transition: all 0.3s;
+}
+
+
+
+
+    /* img food styling */
+    .gallery-food {
+        display:grid;
+        grid-template-columns: repeat( 2 , 1fr);
+        padding:2rem 1rem;
+    }
+    
+
+
+
+
+    /* img gallery */
+    .gallery-food .box-img {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .gallery-food .box-img img {
+        width:100%;
+        aspect-ratio: 4/4;
+        border-radius:3rem;
+        position:relative;
+        height: 100%;
+}
+
+
+
+    /* hide text in width 1020px img gallery */
+    .gallery-food .box-img::before {
+        display: none;
+    }
+
+
+    /* add text for img gallery */
+    .gallery-food .box-img::after {
+        position: absolute;
+        content: attr(data-name-food);
+        font-size: 2rem;
+        white-space: nowrap;
+        background: rgba(53, 52, 52, 0.6);
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: rgb(223, 221, 221);
+        border-radius: 3rem;
+        transition: all 0.5s;
+        scale: 0;
+    }
+
+    .gallery-food .box-img:hover::after {
+        border-radius: 3rem;
+        scale: 1;
+    }
+
+
+
+    /* box icon app styles */
+    .comment-users .parent-box .box-commnet .icon-about-comment {
+        display: grid;
+        grid-template-columns: repeat(2 , 1fr);
+    }
+
+    .comment-users .parent-box .box-commnet .icon-about-comment .icon-app-box a {
+        transition: all 0.5s;
+        font-size: 1.7rem;
+    } 
+
+    .comment-users .parent-box .box-commnet .icon-about-comment:hover .icon-app-box a {
+        font-size: 2rem;
+    }
+
+ 
+    
+
+
+
+    /* btn about in blog section styling */
+    .blog .continer-blog .blog .btn-about {
+        transition: all 0.5s;
+        border: none;
+    }
+    .blog .continer-blog .blog .btn-about:hover {
+        outline: 3px solid #ffffff;
+        background-color: #e60b0b;
+        color: #fff;
+    }
+
+
+
+
+    /* footer styling */
+    /* burger icon in footer styling*/
+    footer .bk-logo-box::before {
+        scale: 1.5;
+    }
+
+
+    /* box id link app styling */
+    footer .icon-text-container .box-icons-id {
+        transition: all 0.5s;
+    }
+
+    footer .icon-text-container .box-icons-id:hover {
+        background-color: #EFEFEF;
+    }
+    
+    footer .icon-text-container .box-icons-id i {
+        font-size: 1.3rem;
+    }
+
+
+    footer .icon-text-container .box-icons-id:hover {
+        color: #EB3007;
+    }
+    
+    
+    footer .icon-text-container .box-icons-id a {
+        font-family: Franklin Gothic;
+        text-decoration: none;
+        color: #fff;
+        margin-left: .2rem;
+    }
+
+    footer .icon-text-container .box-icons-id:hover a {
+        color: #EB3007;
+    }
+}
+
+
+
+/* hide img burger form section */
+@media screen and (max-width: 1020px) {
+    /* img burger in form styling */
+    .section-form .img-box {
+        display: none;
+}
+}
+
+
+
+
+@media screen and (width > 1050px) {
+
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+    width:100%;
+    scale:1.1;
+}
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translateY(28.5rem);
+    }
+}
+
+
+
+@media screen and (width > 1080px) {
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+        transform: translate(3rem ,-3rem);
+    }
+
+    /* name and job chef style */
+    .chef-section .first-box-chef .name-chef {
+        position: relative;
+        top: -7.5rem;
+    }
+    .chef-section .first-box-chef .job-chef {
+        position: relative;
+        top: -7.5rem;
+    }
+}
+
+
+
+
+@media screen and (width > 1100px) {
+   /* box continer styles  */
+    main .option-page {
+        display: grid;
+        grid-template-columns: repeat(4 , 1fr);
+    }
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 30rem);
+    }
+}
+
+
+
+
+
+@media screen and (width > 1150px) {
+
+    /* bk down in chef  */
+    .chef-section .first-box-chef .bk-first-section {
+        transform:translate(4rem , 5rem) skew(20deg);
+        width: 27rem;
+        height:24rem;
+    }
+
+
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+        scale: 1.2;
+        transform: translate(2rem ,-4rem);
+    }
+
+
+    /* name and job chef style */
+    .chef-section .first-box-chef .name-chef {
+        position: relative;
+        top: -7.5rem;
+        left: -2rem;
+    }
+    .chef-section .first-box-chef .job-chef {
+        position: relative;
+        top: -7.5rem;
+        left: -2rem;
+    }
+
+
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 32rem);
+    }
+}
+
+
+
+
+
+
+@media screen and (width > 1200px) {
+
+    /* text about us in about us section */
+    main .aboutUs-container .textus-container .text-aboutUs  {
+        font-size: 1.2rem;
+    }
+
+    /* button in about us section */
+    main .aboutUs-container .textus-container .container-img-btn .btn-aboutUs {
+        font-size: 1.1rem;
+    } 
+
+
+
+    /* bk img in comment users box */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        width:25.5rem;
+        height:25.5rem;
+    }
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 33rem);
+    }
+
+
+
+
+
+    /* berger img in footer section */
+    footer .bk-logo-box::before {
+        scale: 1.7;
+        transform: translateX(-50%) translateY(30%);
+    }
+    /* logo rayka styling */
+    footer .logo-rayka {
+        scale: 1.5;
+    }
+
+}
+
+
+
+
+@media screen and (width > 1250px) {
+    
+    /* bk in helper chef img */
+    .chef-section .img-head-chef .bk-head-chef {
+        transform: translate(7rem ,5rem) skew(-20deg);
+    }
+
+    /* img heleper styling */
+    .chef-section .img-head-chef .img-h-chef {
+        width:16rem;
+    }
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 35rem);
+    }
+}
+
+
+
+
+@media screen and (width > 1300px) {
+    
+    /* img chef styles */
+    .chef-section .first-box-chef .img-chef {
+        scale: 1.2;
+        transform: translate(4rem ,-6rem);
+    }
+
+
+    /* name and job chef style */
+    .chef-section .first-box-chef .name-chef {
+        position: relative;
+        top: -9rem;
+        left: -2rem;
+    }
+    .chef-section .first-box-chef .job-chef {
+        position: relative;
+        top: -9rem;
+        left: -2rem;
+    }
+
+
+
+    /* comment box user styles */
+    .comment-users .parent-box {
+        margin-top: 5rem;
+    }
+
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 37rem);
+    }
+}
+
+
+
+
+
+@media screen and (width > 1350px) {
+    /* img chef styles */
+     .chef-section .first-box-chef .img-chef {
+        scale: 1.2;
+        transform: translate(4rem ,-7rem);
+    }
+
+
+     /* name and job chef style */
+     .chef-section .first-box-chef .name-chef {
+        position: relative;
+        top: -11rem;
+        left: -2rem;
+    }
+    .chef-section .first-box-chef .job-chef {
+        position: relative;
+        top: -11rem;
+        left: -2rem;
+    }
+
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 38rem);
+    }
+}
+
+
+
+
+
+
+@media screen and (width > 1400px) {
+
+    /* logo resraunt_rayka styling */
+    nav .logo-rayka {
+        width: 15%;
+    }
+
+
+    /* bk in chef img styling */
+    .chef-section .first-box-chef .bk-first-section {
+        width: 30rem;
+        height:25rem;
+        transform:translate(5rem , 7rem) skew(20deg);
+    }
+
+
+    /* name and job chef style */
+    .chef-section .first-box-chef .name-chef {
+        position: relative;
+        top: -9rem;
+        left: -2rem;
+    }
+    .chef-section .first-box-chef .job-chef {
+        position: relative;
+        top: -9rem;
+        left: -2rem;
+    }
+
+
+
+    /* heleper chef bk img styling */
+    .chef-section .img-head-chef .bk-head-chef {
+        width: 90%;
+        transform: translate(5rem ,10rem) skew(-20deg);
+    }
+
+
+
+
+    /* title page comment users styles */
+    .comment-users .box-title {
+        margin-top: 5rem;
+    } 
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 40rem);
+    }
+
+
+
+    /* blog section styling */
+    .blog .continer-blog {
+        display: grid;
+        grid-template-columns: repeat(2 , 1fr);
+        justify-content: center;
+        padding: 5rem;
+    }
+}
+
+
+
+@media screen and (width > 1450px) {
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 42rem);
+    }
+}
+
+
+
+@media screen and (width >= 1500px) {
+    /* bk in chef img styling */
+    .chef-section .first-box-chef .bk-first-section {
+        width: 30rem;
+        height:25rem;
+        transform:translate(4rem , 8rem) skew(20deg);
+    }   
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 44rem);
+    }
+}
+
+
+
+
+@media screen and (width >= 1550px) {
+    /* bk in chef img styling */
+    .chef-section .first-box-chef .bk-first-section {
+        width: 30rem;
+        height:25rem;
+        transform:translate(2rem , 9rem) skew(20deg);
+    }    
+}
+
+
+
+
+@media screen and (width >= 1600px) {
+    /* bk in chef img styling */
+    .chef-section .first-box-chef .bk-first-section {
+        width: 30rem;
+        height:25rem;
+        transform:translate(2rem , 10rem) skew(20deg);
+    }    
+
+
+
+    /* img before (bk gradient) */
+    .section-form .img-box::before {
+        width: 30rem;
+        height: 30rem;
+    }
+
+
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 47rem);
+    }
+} 
+
+
+
+@media screen and (width >= 1650px) {
+    /* bk in chef img styling */
+    .chef-section .first-box-chef .bk-first-section {
+        width: 32rem;
+        height:27rem;
+        transform:translate(2rem , 10rem) skew(20deg);
+    }    
+
+
+    /* name and job chef style */
+    .chef-section .first-box-chef .name-chef {
+        position: relative;
+        top: -9rem;
+        left: -5rem;
+    }
+    .chef-section .first-box-chef .job-chef {
+        position: relative;
+        top: -9rem;
+        left: -5rem;
+    }
+
+
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 49rem);
+    }
+}
+
+
+
+
+@media screen and (width >= 1700px) {
+    /* bk in chef img styling */
+    .chef-section .first-box-chef .bk-first-section {
+        width: 32rem;
+        height:27rem;
+        transform:translate(1rem , 11rem) skew(20deg);
+    }    
+
+
+
+    /* bk heleper chef styling */
+    .chef-section .img-head-chef .bk-head-chef {
+        width:80%;
+        height:11rem;
+    }
+
+
+
+    /* img before (bk gradient) */
+    .section-form .img-box::before {
+        width: 33rem;
+        height: 33rem;
+    }
+
+
+    /* comment box user styles */
+    .comment-users .parent-box {
+        margin-top: 8rem;
+    }
+
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 50rem);
+    }
+
+
+
+    /* footer styling */
+    footer .bk-logo-box::before {
+        scale: 2.5;
+    }
+
+
+    /* icon and text end web styling */
+    footer .icon-text-container {
+        width: 60%;
+    }
+}
+
+
+
+
+
+
+
+@media screen and (width >= 1750px) {
+
+    /* bk in chef img styling */
+    .chef-section .first-box-chef .bk-first-section {
+        transform:translate(1rem , 12rem) skew(20deg);
+    }
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 52rem);
+    }
+} 
+
+
+
+
+
+@media screen and (width >= 1800px) {
+    /* bk in chef img styling */
+    .chef-section .first-box-chef .bk-first-section {
+        transform:translate(-2rem , 13rem) skew(20deg);
+    }
+
+
+
+    /* img before (bk gradient) */
+    .section-form .img-box::before {
+        width: 35rem;
+        height: 35rem;
+    }
+
+
+
+
+
+    /* bk img user comment */
+    .comment-users .parent-box .box-commnet .user-img::before {
+        content:"";
+        position:absolute;
+        width:35rem;
+        height:35rem;
+    }
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 54rem);
+    }
+}
+
+
+
+
+
+
+@media screen and (width >= 1850px) {
+    /* bk in chef img styling */
+    .chef-section .first-box-chef .bk-first-section {
+        transform:translate(-2rem , 14rem) skew(20deg);
+    }
+
+
+    /* img before (bk gradient) */
+    .section-form .img-box::before {
+        width: 36rem;
+        height: 36rem;
+    }
+
+
+
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 55rem);
+    }
+} 
+
+
+
+
+@media screen and (width >= 1900px) {
+    /* bk in chef img styling */
+    .chef-section .first-box-chef .bk-first-section {
+        transform:translate(-3rem , 15rem) skew(20deg);
+    } 
+    
+    
+    /* icon double quotes box comment styles  */
+    .comment-users .parent-box .box-commnet .icon-quotes {
+        transform: translate(2rem , 57rem);
+    }
+} 
+
+
+
+/* تا عرض 1920 پیکسل  */
+/* دیباگ کل ساعت اخر کار */
